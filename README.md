@@ -12,6 +12,10 @@ A 22 kg quadruped I designed and built myself: 12 actuated joints (GIM6010-8 act
 
 [![The robot walking](https://img.youtube.com/vi/NN0olZ12tKU/hqdefault.jpg)](https://www.youtube.com/watch?v=NN0olZ12tKU) [![The robot walking](https://img.youtube.com/vi/jNnypOkw2S4/hqdefault.jpg)](https://www.youtube.com/watch?v=jNnypOkw2S4)
 
+In simulation — walking, and PPO training on many robots in parallel:
+
+[![Walking in the simulator](https://img.youtube.com/vi/04PafrVuNVA/hqdefault.jpg)](https://www.youtube.com/watch?v=04PafrVuNVA) [![PPO training](https://img.youtube.com/vi/YWU7nsmcQC0/hqdefault.jpg)](https://www.youtube.com/watch?v=YWU7nsmcQC0)
+
 ## Projects
 
 | Repository | What it is |
